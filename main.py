@@ -50,7 +50,7 @@ def health():
     return {"status": "ok"}
 
 
-@app.post("/add")
+@app.post("/subtract")
 def add(body: Numbers):
     return {"result": body.a - body.b}
 
